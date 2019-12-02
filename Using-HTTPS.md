@@ -3,10 +3,6 @@ Radiance does not currently support https connections. So, to maintain the secur
 This is what I am using.
 ```
 server {
-    root /var/www/master/public/;
-
-    index index.php;
-
     server_name pu-239.pw;
 
     access_log off;
